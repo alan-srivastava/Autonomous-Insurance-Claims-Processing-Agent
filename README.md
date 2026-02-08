@@ -60,9 +60,9 @@ cd backend
 npm install
 ```
 
-3. Create a `.env` file in the backend directory:
+3. Create a `.env.example` file in the backend directory:
 ```env
-MONGODB_URI=mongodb+srv://alankrit3617_db_user:zL8OVou4sbrwJZvb@cluster0.hkhqut9.mongodb.net/insurance_claims
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.hkhqut9.mongodb.net/insurance_claims
 PORT=5000
 NODE_ENV=development
 ```
