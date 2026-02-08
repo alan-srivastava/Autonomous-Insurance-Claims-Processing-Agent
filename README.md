@@ -1,6 +1,9 @@
 # Autonomous Insurance Claims Processing Agent
 
-A MERN stack application for processing First Notice of Loss (FNOL) PDF documents, extracting claim data, and automatically routing claims based on business rules.
+<img width="1920" height="1020" alt="Screenshot 2026-02-08 203330" src="https://github.com/user-attachments/assets/83f21724-21a9-4756-83b3-dd6db41165ca" />
+
+A MERN stack application for processing First Notice of Loss (FNOL) PDF documents,
+extracting claim data, and automatically routing claims based on business rules.
 
 ## Features
 
